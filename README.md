@@ -11,8 +11,8 @@
    <br>
   <img alt="React" src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB"/>
   <img alt="Node.js" src="https://img.shields.io/badge/Node.js-43853D?style=for-the-badge&logo=node.js&logoColor=white"/>
-  <img alt="Docker" src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white"/>
   <img alt="PostgreSQL" src="https://img.shields.io/badge/PostgreSQL-336791?style=for-the-badge&logo=postgresql&logoColor=white"/>
+  <img alt="Docker" src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white"/>
   <br>
 </p>
   
@@ -26,7 +26,7 @@
 
 <p>
   <a href="https://www.gitanimals.org/">
-    <img alt="GitAnimals" src="https://render.gitanimals.org/lines/gpdnjs8?contribution-view=false&pet-id=748557177917257560" width="1000" height="120"/>
+    <img alt="GitAnimals" src="https://render.gitanimals.org/lines/gpdnjs8?pet-id=748557177917257560" width="1000" height="120"/>
   </a>
 </p>
 
