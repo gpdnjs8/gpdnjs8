@@ -26,7 +26,7 @@
 
 <p>
   <a href="https://www.gitanimals.org/">
-    <img alt="GitAnimals" src="https://render.gitanimals.org/lines/gpdnjs8?pet-id=748557177917257560" width="1000" height="120"/>
+    <img alt="GitAnimals" src="https://render.gitanimals.org/farms/gpdnjs8?v=2" width="600" height="300"/>
   </a>
 </p>
 
