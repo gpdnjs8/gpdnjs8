@@ -21,13 +21,8 @@
 <!-- Stats -->
 <h3>📊 Stats </h3>
 <p>
-  <img alt="Most Used Languages" src="https://github-stats-extended.vercel.app/api/top-langs/?username=gpdnjs8&layout=compact&langs_count=8&hide=jupyter%20notebook&hide_border=true"/>
-</p>
-
-<p>
-  <a href="https://www.gitanimals.org/">
-    <img alt="GitAnimals" src="https://render.gitanimals.org/farms/gpdnjs8?v=2" width="600" height="300"/>
-  </a>
+  <img alt="Most Used Languages" src="https://github-stats-extended.vercel.app/api/top-langs/?username=gpdnjs8&layout=compact&langs_count=8&hide=jupyter%20notebook&border_color=7EC8E3&title_color=3A9BC1&border_radius=10" height="165" align="middle"/>
+  <a href="https://www.gitanimals.org/"><img alt="GitAnimals" src="https://render.gitanimals.org/lines/gpdnjs8?pet-id=926092567756491881" width="400" height="120" align="middle"/></a>
 </p>
 
 </div>
